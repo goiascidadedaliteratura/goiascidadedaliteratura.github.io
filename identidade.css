@@ -1,0 +1,63 @@
+/* Cores do guia v2 de Maria Eugênia Alcântara. A assinatura fica sobre o creme. */
+:root {
+  --ink:#4E3819; --muted:#675432; --paper:#F4F1E5; --white:#FFFEF9;
+  --line:#D5CAAB; --deep:#06501D; --green:#DFEAD8; --ochre:#FAE9C7;
+  --rose:#F6E1D7; --blue:#E8E4D5; --focus:#B6501D;
+  --maria-creme:#E9E5CF; --maria-ocre:#E59B27; --maria-terracota:#B6501D;
+}
+body{background:var(--paper)}
+a{color:var(--deep)}
+.mast{background:var(--maria-creme);border-top:4px solid var(--deep)}
+.mast-inner{padding-block:.95rem}
+.brand{color:var(--ink);font-size:clamp(1.08rem,2vw,1.45rem)}
+.brand small,.eyebrow,.side-foot{letter-spacing:.15em}
+.brand small{color:var(--deep)}
+.sidebar nav a[aria-current]{background:#DFE7D6;color:var(--deep)}
+.sidebar nav a:hover,.chip:hover{background:#E8EBDD}
+.hero{
+  min-height:0;
+  align-items:center;
+  grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+  gap:clamp(1.4rem,4vw,3.2rem);
+  color:var(--ink);
+  background:var(--maria-creme);
+  border:1px solid var(--line);
+  border-radius:.75rem;
+  padding:clamp(1.25rem,4.5vw,3rem);
+}
+.hero-copy{min-width:0}
+.hero h1{font-size:clamp(2.65rem,6vw,4.9rem);margin-bottom:.34em}
+.hero p:not(.eyebrow){color:var(--ink);max-width:34rem}
+.hero .eyebrow,.tile .eyebrow{color:var(--deep)}
+.signature{min-width:0;margin:0;text-align:center}
+.signature img{display:block;width:min(100%,24rem);height:auto;margin-inline:auto}
+.signature figcaption{margin-top:.75rem;font-size:.78rem;color:var(--muted)}
+.btn,.btn.heroalt{color:var(--deep);background:transparent;border-color:#748367}
+.btn:hover,.btn.heroalt:hover{background:#E2E9D7}
+.btn.primary,.toast{background:var(--deep);color:#fff;border-color:var(--deep)}
+.btn.primary:hover{background:#0D6229}
+.tile,.field,.metric,.source,.brief{background:var(--white)}
+.metric span{color:var(--deep)}
+.metric:hover{background:#EBECDA}
+.callout{border-color:var(--maria-terracota);background:#F7EFDC}
+.field[open]{border-color:#899579}
+.field summary:after,.draft{color:var(--deep)}
+.gap-card{border-left-color:var(--maria-terracota)}
+@media(max-width:650px){
+  .mast-inner{gap:.65rem}
+  .hero{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+  .hero h1{font-size:clamp(2.4rem,9vw,3.15rem)}
+  .hero br{display:none}
+  .signature{grid-row:1}
+  .signature img{width:min(65%,13rem)}
+  .signature figcaption{margin-top:.45rem}
+  .hero .eyebrow{margin-bottom:.55rem}
+}
+@media(max-width:420px){
+  .brand small{letter-spacing:.082em}
+  .signature img{width:min(72%,13rem)}
+}
+@media print{
+  .hero{background:#fff}
+  .signature img{width:12rem}
+}

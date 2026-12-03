@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Ilustração editorial: banca de feira com livro e microfone, entre folhas do Cerrado">
+<rect width="800" height="520" fill="#173e2b"/>
+<circle cx="590" cy="164" r="111" fill="#e6a13b"/>
+<path d="M0 298Q95 244 183 271q127 38 231-22t226 7q88 45 160 8v256H0z" fill="#315a3b"/>
+<path d="M0 322q118-32 233-7t234-18q123-38 333 15M0 361q103-34 240-12t223-17q118-31 337 24M0 416q145-39 250-12t209-29q104-41 341 15" fill="none" stroke="#819166" opacity=".36" stroke-width="2"/>
+<path d="M124 429h552M176 221v208m435-208v208M183 372h422" stroke="#e8d0a0" stroke-width="9" stroke-linecap="round"/>
+<path d="M147 218l72-84h356l76 84z" fill="#f9ead0"/>
+<path d="M218 134h69l-36 84H148zm134 0h74l4 84H317zm144 0h80l75 84H537z" fill="#b6501d"/>
+<path d="M147 218h504v23q-49 44-100 1-51 43-101 0-50 43-101 0-50 43-102 0-53 41-100-1z" fill="#e8bd74"/>
+<path d="M402 352q-64-40-151-19v-64q83-27 151 17 65-42 154-17v64q-85-21-154 19z" fill="#fff0cb" stroke="#3e2c17" stroke-width="6" stroke-linejoin="round"/>
+<path d="M402 287v63m-122-54q47-11 94 8m-94 12q47-8 94 7m55-19q43-23 97-14m-97 33q48-23 97-12" stroke="#9a6f3f" stroke-width="4" fill="none"/>
+<path d="M575 346v-56m-24 57h49m-25-55q-21 0-21-22v-8m21 30q20 0 20-22v-8" stroke="#e5a743" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="565" y="242" width="20" height="41" rx="10" fill="#e5a743"/>
+<path d="M63 443q13-71 74-117m-43 69q-48 4-57-30 46-4 57 30zm14-26q-31-26-22-52 35 19 22 52zm-29 56q-48 11-65-18 34-17 65 18zm650 27q-12-60-63-109m25 61q45-4 55-38-46 6-55 38zm-12-27q37-30 19-55-24 18-19 55z" fill="#9ba96d" stroke="#9ba96d" stroke-width="3" stroke-linecap="round"/>
+</svg>

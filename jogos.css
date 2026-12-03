@@ -1,0 +1,91 @@
+/* Área lúdica: texturas em CSS e ícones desenhados para a central. */
+.jl-wrap{
+  --jl-cream:#E9E5CF;--jl-brown:#4E3819;--jl-green:#06501D;--jl-ochre:#E59B27;
+  --jl-paper:#fffdf5;--jl-line:#cdbc93;--jl-muted:#66532e;
+  color:var(--jl-brown);max-width:64rem;margin:auto;padding-bottom:2rem
+}
+.jl-wrap [hidden]{display:none!important}
+.jl-wrap :is(button,a,summary):focus-visible{outline:3px solid #A34A16;outline-offset:3px}
+.jl-wrap .jl-intro{
+  background:var(--jl-green);color:#fff9e6;position:relative;isolation:isolate;
+  padding:clamp(1.5rem,5vw,3.5rem);border-radius:1rem;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:1rem
+}
+.jl-intro h1{color:#fff9e6;margin:0 0 .65rem;font-size:clamp(2.85rem,7vw,5.45rem);line-height:.98}
+.jl-intro p:not(.jl-kicker){max-width:28rem;font-size:1.08rem;margin-bottom:0;color:#eee5ca}
+.jl-kicker{text-transform:uppercase;letter-spacing:.13em;font-weight:800;font-size:.78rem;margin:0 0 .75rem;color:var(--jl-green)}
+.jl-intro .jl-kicker{color:#f7cc78}
+.jl-intro-stamp{
+  min-width:0;flex:0 0 clamp(7rem,24vw,13rem);aspect-ratio:1;transform:rotate(9deg);
+  color:var(--jl-brown);background:var(--jl-ochre);border-radius:50%;display:grid;place-items:center;
+  box-shadow:0 0 0 .65rem #f8d58930,inset 0 0 0 .42rem #fff2ab4f
+}
+.jl-intro-stamp svg{width:66%;height:66%}
+.jl-picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+.jl-picker button{
+  display:flex;align-items:center;gap:.65rem;text-align:left;min-width:0;appearance:none;
+  border:1px solid var(--jl-line);border-radius:.65rem;padding:.72rem .85rem;background:var(--jl-paper);
+  color:var(--jl-brown);font:inherit;cursor:pointer
+}
+.jl-picker svg{flex:0 0 2.65rem;width:2.65rem;height:2.65rem;color:var(--jl-green)}
+.jl-picker strong,.jl-picker small{display:block}
+.jl-picker small{font-size:.84rem;color:var(--jl-muted)}
+.jl-picker button[aria-pressed=true]{background:var(--jl-cream);outline:1px solid var(--jl-green);outline-offset:-1px;box-shadow:inset 0 -3px var(--jl-green)}
+.jl-board{border:1px solid var(--jl-line);background:var(--jl-paper);border-radius:.85rem;padding:clamp(1rem,4.2vw,2.4rem)}
+.jl-board h2{max-width:36rem;margin:.6rem 0 1rem}
+.jl-board-top{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem}
+.jl-counter{font-weight:700;font-size:.86rem;color:var(--jl-green);margin:0 0 .55rem;text-align:right}
+.jl-track{display:flex;gap:.35rem;max-width:13rem;margin:.05rem 0 1.3rem}
+.jl-track span{height:.23rem;border-radius:10px;flex:1;background:#ded3ad}
+.jl-track .jl-past{background:var(--jl-green)}
+.jl-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;max-width:44rem}
+.jl-option,.jl-primary,.jl-secondary{font:inherit;appearance:none;cursor:pointer;border-radius:.52rem}
+.jl-option{
+  display:flex;align-items:center;gap:.62rem;text-align:left;padding:.62rem .7rem;min-height:3.45rem;min-width:0;
+  border:1px solid #b5a67e;background:#fffdf5;color:var(--jl-brown)
+}
+.jl-letter{
+  flex:0 0 1.75rem;height:1.75rem;border-radius:50%;background:var(--jl-cream);color:var(--jl-green);
+  display:grid;place-items:center;font-size:.85rem;font-weight:800
+}
+.jl-option:not([aria-disabled=true]):hover,.jl-picker button:hover{background:#f5e8c4}
+.jl-option[aria-disabled=true]{cursor:default}
+.jl-option.jl-certa{border:2px solid var(--jl-green);background:#e1ebd7}
+.jl-option.jl-tentativa{border:2px solid #A34A16;background:#f5e3cf}
+.jl-option small{margin-left:auto;white-space:nowrap;font-size:.72rem;font-weight:800}
+.jl-hint{margin:.9rem 0 0;font-size:.95rem}
+.jl-hint summary{font-weight:700;color:var(--jl-green);cursor:pointer;width:fit-content}
+.jl-hint p{margin:.35rem 0 0}
+.jl-quiz-result.jl-show,.jl-memory-status{background:#f1ecd6;border-left:4px solid #b9571d;padding:.7rem .9rem;margin:1rem 0}
+.jl-quiz-result p{margin:.1rem 0}
+.jl-ref{font-size:.85rem}
+.jl-primary,.jl-secondary{font-weight:800;padding:.65rem .86rem;min-height:2.8rem}
+.jl-primary{color:#fff7df;background:var(--jl-green);border:1px solid var(--jl-green)}
+.jl-primary:hover{background:#136b2e}
+.jl-secondary{background:var(--jl-paper);color:var(--jl-green);border:1px solid #958761}
+.jl-secondary:hover{background:var(--jl-cream)}
+.jl-deck{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.55rem;max-width:46rem}
+.jl-card{
+  position:relative;min-width:0;min-height:7rem;padding:.65rem .4rem;display:grid;place-content:center;justify-items:center;gap:.32rem;
+  appearance:none;font:inherit;border:1px solid var(--jl-green);border-radius:.7rem;color:#f6dea3;background:
+  repeating-linear-gradient(130deg,transparent 0 9px,#f9d57615 9px 10px),var(--jl-green);
+  box-shadow:inset 0 0 0 .25rem #fff7ce24;cursor:pointer
+}
+.jl-card:not([aria-disabled=true]):hover{background-color:#14642a}
+.jl-card svg{width:2rem;height:2rem}
+.jl-card-num{display:block;font-size:.87rem;font-weight:750;line-height:1}
+.jl-card.jl-open{cursor:default;background:#f3e5ba;color:var(--jl-brown);border-color:#946c30}
+.jl-card.jl-matched{background:#e1ebd7;border-color:var(--jl-green)}
+.jl-card.jl-open span{line-height:1.25;font-family:Georgia,serif;font-weight:700;font-size:.98rem;overflow-wrap:anywhere}
+.jl-card small{text-transform:uppercase;font-size:.68rem;line-height:1.2;letter-spacing:.06em;font-weight:850;color:var(--jl-green)}
+.jl-memory-controls{display:flex;flex-wrap:wrap;gap:.55rem}
+.jl-bottom{margin:1rem 0 0;font-weight:750}
+@media(max-width:600px){
+ .jl-picker{gap:.5rem}.jl-picker button{align-items:flex-start;padding:.58rem;gap:.3rem}.jl-picker svg{width:1.45rem;height:1.45rem;flex-basis:1.45rem}
+ .jl-intro-stamp{flex-basis:5rem;box-shadow:0 0 0 .4rem #f8d58930,inset 0 0 0 .25rem #fff2ab4f}
+ .jl-intro h1{font-size:clamp(2.3rem,11vw,3.6rem)}
+ .jl-intro p:not(.jl-kicker){font-size:.97rem}.jl-options{grid-template-columns:1fr}
+ .jl-deck{grid-template-columns:repeat(2,minmax(0,1fr))}.jl-card{min-height:6rem}
+ .jl-picker small{font-size:.75rem}
+}
+@media(max-width:330px){.jl-intro-stamp{display:none}.jl-picker svg{display:none}}
+.jl-picker button[aria-pressed=true]:focus-visible{outline:3px solid #A34A16;outline-offset:3px}
