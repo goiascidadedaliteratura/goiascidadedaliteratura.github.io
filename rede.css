@@ -1,0 +1,42 @@
+.rede{max-width:1250px;margin:auto;--rede-ink:#203c31;--rede-cream:#fff6df;--rede-line:#dac9a8;--rede-red:#99491f}
+.rede-hero{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);background:var(--rede-ink);color:var(--rede-cream);border-radius:7px;overflow:hidden}
+.rede-hero>div{padding:clamp(1.25rem,4.8vw,4.4rem);align-self:center}
+.rede-hero h1{color:var(--rede-cream);font-size:clamp(2.35rem,5vw,4.75rem);text-wrap:balance;line-height:1;max-width:15ch}
+.rede-hero p:not(.eyebrow),.rede-section-head p:not(.eyebrow){font-size:clamp(1.05rem,2vw,1.24rem);max-width:57ch}
+.rede-hero .eyebrow,.rede-section-head .eyebrow{color:#f0c47b}
+.rede-hero figure{background:#1c352c;min-width:0;margin:0;display:flex;flex-direction:column}
+.rede-hero img{flex:1;width:100%;height:0;min-height:250px;object-fit:cover;display:block}
+.rede-hero figcaption{padding:.45rem .8rem;font-size:.82rem}.rede-hero a{color:#fff4d9}
+.rede-doors{margin:clamp(1.3rem,4vw,3rem) 0}
+.rede-door-grid,.rede-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}
+.rede-door-grid>a,.rede-tabs>a{border:1px solid var(--rede-line);background:#fffaf0;padding:1rem;display:flex;gap:.64rem;align-items:center;border-radius:5px;color:#1e4031;text-decoration:none;line-height:1.25}
+.rede-door-grid>a:hover,.rede-tabs>a:hover,.rede-tabs>a[aria-current=page]{background:#265043;color:#fff5dd;border-color:#265043}
+.rede-door-grid strong{font:700 1.12rem/1.16 Georgia,serif}.rede-door-grid small{display:block;margin-top:.38rem;font-size:.88rem;color:inherit}
+.rede-mark{display:inline-block;width:.98rem;height:.98rem;flex:0 0 .98rem;border:2px solid currentColor;background:var(--rede-dot,#d6ae66);border-radius:50% 50% 50% 0}
+.rede-door-grid>a:nth-child(2),.rede-tabs>a:nth-child(2){--rede-dot:#deaf6a}.rede-door-grid>a:nth-child(3),.rede-tabs>a:nth-child(3){--rede-dot:#b9cbad}.rede-door-grid>a:nth-child(4),.rede-tabs>a:nth-child(4){--rede-dot:#c78f91}
+.rede-body{max-width:1070px;margin:1.9rem auto 0}
+.rede-about{padding:clamp(1rem,4vw,2rem);background:#fffaf0;border:1px solid var(--rede-line);border-radius:5px;margin-bottom:1.8rem}
+.rede-about p,.rede-duty{max-width:75ch}
+.rede-status{border-left:3px solid var(--rede-red);padding-left:.9rem}
+.rede-trade,.rede-cities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+.rede-trade article{background:#e3ebdb;border:1px solid #c4cfb9;border-radius:5px;padding:1.2rem}
+.rede-trade article:nth-child(2){background:#f4e6c8;border-color:#dbc9a8}
+.rede-stitch{font-size:1.35rem;font-family:Georgia,serif;color:#7d4927}.rede-trade article p:last-child,.rede-project p:last-child{margin-bottom:0}
+.rede-duty{margin-top:1rem}
+.rede-crumb{margin-bottom:.7rem}
+.rede-section-head{padding:clamp(1.2rem,5vw,3.45rem);background:#243e33;color:var(--rede-cream);border-radius:7px;border-bottom:6px solid #b58243}
+.rede-section-head.accent-1{background:#493b28;border-color:#d6a159}
+.rede-section-head.accent-2{background:#254745;border-color:#a3b9a3}
+.rede-section-head.accent-3{background:#433344;border-color:#c78f91}
+.rede-section-head h1{color:inherit;font-size:clamp(2.65rem,6vw,5.4rem)}
+.rede-tabs{margin:1rem auto 1.5rem}
+.rede-project,.rede-case{border-left:4px solid var(--rede-red);background:#f7e9cf;padding:1rem 1.2rem;margin:1rem 0 1.65rem}
+.rede-project small{color:#4a3e2e}
+.rede-city{background:#fffbf0;border:1px solid var(--rede-line);border-radius:5px;padding:1.12rem;min-width:0}
+.rede-city h3{font:1.65rem/1.12 Georgia,serif}.rede-city .eyebrow{color:#795231}
+.rede-help{color:#44554b}
+.rede-trails{margin-top:1.7rem}
+.rede-teaser{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem;margin:2rem auto 0;padding:clamp(1rem,4vw,2.2rem);background:#e4ecdc;border:1px solid #c3cfba;border-radius:6px;max-width:1250px}
+.rede-teaser h2{margin:0;font-size:clamp(1.35rem,3vw,2.35rem)}
+@media(max-width:850px){.rede-tabs,.rede-door-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:590px){.rede-hero,.rede-trade,.rede-cities{grid-template-columns:minmax(0,1fr)}.rede-hero img{height:auto;min-height:0;aspect-ratio:2/1}.rede-hero h1{font-size:clamp(2.25rem,9vw,3.1rem)}.rede-door-grid>a,.rede-tabs>a{padding:.7rem;gap:.45rem}.rede-door-grid strong,.rede-tabs>a{font-size:.97rem}.rede-door-grid small{font-size:.83rem}.rede-mark{width:.78rem;height:.78rem;flex-basis:.78rem}}

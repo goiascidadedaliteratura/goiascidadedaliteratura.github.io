@@ -1,0 +1,47 @@
+.go-news,.go-news-bridge{max-width:1250px;margin:auto;color:#263b33}
+.go-news-hero{display:grid;grid-template-columns:1.25fr 1fr;overflow:hidden;border-radius:8px;background:#233c34;color:#fff5d9;min-height:280px}
+.go-news-hero>div{padding:clamp(1.15rem,4.8vw,4.2rem)}
+.go-news-hero h1{color:inherit;font-size:clamp(2.6rem,7vw,5.7rem);line-height:.98;max-width:13ch;margin:.4rem 0 1rem;text-wrap:balance}
+.go-news-hero p{max-width:50ch;font-size:clamp(1rem,2vw,1.22rem);margin-bottom:0}
+.go-news-hero .eyebrow{color:#f0c786}
+.go-news-hero figure{position:relative;margin:0;min-height:245px}
+.go-news-hero img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.go-news-hero figcaption{position:absolute;bottom:0;right:0;background:#22322bed;color:#fff5dc;font-size:.78rem;padding:.3rem .65rem;text-align:right}
+.go-news-hero figcaption a{color:inherit}
+.go-news-tabs{display:flex;flex-wrap:wrap;gap:.42rem;padding:.8rem 0;border-bottom:1px solid #cdb88c}
+.go-news-tabs a{color:#263b33;border:1px solid transparent;text-decoration:none;font-weight:700;padding:.45rem .69rem;border-radius:4px}
+.go-news-tabs a[aria-current=page]{background:#244838;color:#fff9e9}
+.go-news-tabs a:not([aria-current]):hover{border-color:#a69060}
+.go-news-controls{display:grid;align-items:end;grid-template-columns:1.3fr 1fr .85fr auto;gap:.65rem;padding:.85rem;border:1px solid #c9b98f;border-radius:6px;background:#fffaf1}
+.go-news-controls[hidden],.go-news-tools[hidden],.go-news-tools label[hidden]{display:none}
+.go-news-controls label{display:grid;gap:.3rem;min-width:0;font-weight:700}
+.go-news-controls .control{width:100%;min-width:0;min-height:42px;font-size:1rem;margin:0;background:#fffdf7}
+.go-news-controls button{min-height:42px}
+.go-news-tools{display:flex;align-items:center;gap:.6rem 1rem;flex-wrap:wrap;margin:.85rem 0}
+.go-news-tools [role=status],.go-news-note{font-size:.9rem;color:#485e52}
+.go-news-note{max-width:78ch;margin:.75rem 0}
+.go-news-grid,.go-news-directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
+.go-news-card,.go-news-directory>section{background:#fffcf3;border:1px solid #cabb95;border-radius:6px;padding:clamp(.85rem,2vw,1.45rem);min-width:0}
+.go-news-card{display:flex;flex-direction:column}
+.go-news-card h2,.go-news-directory h2{font-size:clamp(1.45rem,2.45vw,2.03rem);line-height:1.06;margin:.52rem 0;color:inherit;overflow-wrap:anywhere}
+.go-news-highlight{grid-column:span 2;background:#fae7c9;border-color:#ad7546}
+.go-news-highlight h2{font-size:clamp(1.65rem,3vw,2.58rem)}
+.go-news-meta,.go-news-tags{display:flex;gap:.4rem .68rem;align-items:center;flex-wrap:wrap}
+.go-news-meta{font-size:.88rem}
+.go-news-meta>span:first-child{background:#e4ead9;color:#294634;font-weight:700;padding:.19rem .43rem;border-radius:3px}
+.go-news-meta .gn-auto{color:#465e52;font-size:.8rem}
+.go-news-origin{font-size:.92rem;font-weight:700;color:#4d4436}
+.go-news-card p{margin:.65rem 0;font-size:1rem;max-width:68ch}
+.go-news-tags{margin-top:auto;padding:.63rem 0 .45rem}
+.go-news-tags button{border:1px solid #877855;border-radius:50px;background:transparent;color:#273e33;padding:.22rem .5rem;font-size:.84rem;cursor:pointer}
+.go-news-tags button:hover{background:#e3e9d7}
+.go-news-out a,.go-news-directory a{color:#1e5a44;font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.go-news-empty{grid-column:1/-1}
+.go-news #gn-more{margin:1rem 0}
+.go-news-directory ul{padding-left:1.2rem}
+.go-news-directory li{margin:.47rem 0}
+.go-news-bridge{margin:1.4rem auto 0;background:#e4ead9;border:1px solid #b4bfaa;border-radius:6px;padding:1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;align-items:center;justify-content:space-between}
+.go-news-bridge h2,.go-news-bridge p{margin:.35rem 0}
+.go-news :focus-visible{outline:3px solid #305763;outline-offset:3px}
+@media(max-width:780px){.go-news-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.go-news-grid,.go-news-directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.go-news-grid,.go-news-directory,.go-news-hero,.go-news-controls{grid-template-columns:minmax(0,1fr)}.go-news-highlight{grid-column:auto}.go-news-hero figure{min-height:155px}.go-news-tabs{gap:.25rem}.go-news-tabs a{padding:.36rem .49rem;font-size:.91rem}}
