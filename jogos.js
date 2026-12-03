@@ -24,7 +24,7 @@
       pergunta: 'Que dois nomes ganharam esculturas na Praça do Coreto em julho de 2026?',
       opcoes: ['Cora Coralina e Bernardo Élis', 'Leodegária de Jesus e Hugo de Carvalho Ramos', 'Regina Lacerda e Rosarita Fleury', 'Félix de Bulhões e Cora Coralina'],
       certa: 1, dica: 'A dupla inclui uma poeta e um autor de contos do sertão.',
-      leitura: 'Na Praça do Coreto, as esculturas de Leodegária e Hugo fazem da praça também um lugar de memória literária.',
+      leitura: 'As esculturas de Leodegária e Hugo no Coreto e a de Cora Coralina junto à Ponte da Lapa formam um conjunto de três monumentos em duas paradas.',
       fonte: 'coreto',
     },
     {

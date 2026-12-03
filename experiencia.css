@@ -13,3 +13,40 @@ body{background:#f6f1e5}.mast{border-top:0;background:var(--forest);color:#fff7e
 
 /* A capa pública não depende de uma marca gráfica ainda não liberada. */
 .book-spread{grid-template-columns:minmax(0,1fr)}
+
+/* O retrato de Cora tem um lado inteiro da capa, sem texto sobre a escultura. */
+.monument-cover{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);min-height:0;background:var(--forest);align-items:stretch}
+.monument-cover::after{display:none}
+.monument-cover .book-spread{order:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1.35rem;padding:clamp(1.25rem,4vw,4rem) clamp(1.25rem,5.5vw,5.3rem);width:100%;min-width:0;margin:0}
+.monument-cover .cover-stamp{width:clamp(94px,11vw,150px);margin:0;padding:.5rem .6rem .34rem}
+.monument-cover .cover-copy h1{font-size:clamp(3.45rem,7.8vw,8.05rem)}
+.monument-cover-image{order:1;position:relative;min-height:clamp(475px,52vw,670px);background:#365b49}
+.monument-cover .cover-photo{z-index:auto;object-position:65% 54%;display:block}
+.monument-cover-image span{position:absolute;right:1rem;bottom:1rem;background:#133427;color:#fff8e7;padding:.36rem .65rem;border-radius:.2rem;font-size:.82rem}
+.monuments-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-bottom:1rem}
+.monuments-gallery article{min-width:0;background:#fff8e9;border:1px solid #ddd0af;border-radius:.55rem;overflow:hidden;display:flex;flex-direction:column}
+.monuments-gallery .go-photo img{aspect-ratio:5/4;height:auto;object-position:center 49%}
+.monuments-gallery img[src*=cora-escultura], .atlas-story img[src*=cora-escultura]{object-position:65% 54%}
+.monument-copy{padding:.95rem 1rem 1.15rem;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.monument-copy .eyebrow{color:var(--moss);margin:0 0 .26rem}
+.monument-copy h3{font:1.7rem/1.1 var(--go-serif);margin:0 .1rem .4rem 0}
+.monument-copy p:not(.eyebrow){margin:.3rem 0 1rem}
+.monument-copy .site-btn{margin-top:auto}
+#monumentos-head{scroll-margin-top:1rem}
+@media(max-width:650px){
+ .monument-cover{grid-template-columns:1fr}
+ .monument-cover .book-spread{order:1;padding:1.35rem 1rem 1.6rem;gap:.85rem}
+ .monument-cover .cover-copy h1{font-size:clamp(3.3rem,14vw,5.15rem)}
+ .monument-cover .cover-stamp{width:95px}
+ .monument-cover-image{order:0;min-height:0;aspect-ratio:5/4;max-height:28rem}
+ .monuments-gallery{grid-template-columns:1fr}
+ .monuments-gallery article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+ .monuments-gallery .go-photo img{aspect-ratio:4/5}
+ .monument-copy{padding:.75rem}
+ .monument-copy h3{font-size:1.4rem}
+}
+@media(max-width:380px){.monuments-gallery article{display:flex}.monuments-gallery .go-photo img{aspect-ratio:5/4}}
+@media print{.monument-cover{display:block}.monument-cover-image{display:none}}
+
+@media(min-width:651px){.monuments-gallery article:not(:first-child) .monument-copy{padding-top:1.3rem}}
+@media(max-width:650px){.monuments-gallery article:not(:first-child){display:flex}}
