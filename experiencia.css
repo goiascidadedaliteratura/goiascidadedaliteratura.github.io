@@ -50,3 +50,4 @@ body{background:#f6f1e5}.mast{border-top:0;background:var(--forest);color:#fff7e
 
 @media(min-width:651px){.monuments-gallery article:not(:first-child) .monument-copy{padding-top:1.3rem}}
 @media(max-width:650px){.monuments-gallery article:not(:first-child){display:flex}}
+.monument-cover .cover-photo[src*=cora-bronze]{object-fit:contain;object-position:center;background:#303833}.monuments-gallery img[src*=cora-bronze],.atlas-story img[src*=cora-bronze]{object-fit:contain;background:#e9dfc3}

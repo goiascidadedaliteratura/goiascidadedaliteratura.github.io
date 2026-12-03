@@ -5,7 +5,7 @@ const guiaTurismo='https://goias.go.gov.br/public/secretarias/smtde';
 const cartaTurismo='https://goias.go.gov.br/publicacoes/carta_servicos_2021_2028.pdf#page=71';
 const leiaNav=dest=>'<nav class="aula-nav" aria-label="Preparar a visita">'+[['visitar','Passear e se hospedar'],['leitura','Onde ler'],['mapa','Atlas literário']].map(([h,t])=>'<a href="#'+h+'" '+(h===dest?'aria-current="page"':'')+'>'+t+'</a>').join('')+'</nav>';
 const localPontos=[
- ['cora','Escultura de Cora Coralina e Ponte da Lapa','Centro Histórico','Comece à beira do Rio Vermelho, pela escultura de Cora. Complete o conjunto com Leodegária de Jesus e Hugo de Carvalho Ramos no Coreto. Confira a visita à Casa de Cora separadamente.',40,'coraEscultura'],
+ ['cora','Cora de bronze e Ponte da Lapa','Centro Histórico','Comece à beira do Rio Vermelho, pela escultura de bronze de Cora. Complete o conjunto com Leodegária de Jesus e Hugo de Carvalho Ramos no Coreto. Confira a visita à Casa de Cora separadamente.',40,'coraEscultura'],
  ['coreto','Praça do Coreto','Centro Histórico','Encontre Leodegária de Jesus e Hugo de Carvalho Ramos nos bancos da praça. A escultura de Cora Coralina, junto à Ponte da Lapa, completa a visita.',44,'panorama'],
  ['chafariz','Chafariz e Museu das Bandeiras','Centro Histórico','Leia a relação entre o chafariz, a praça e o edifício que hoje abriga o Museu das Bandeiras.',45,'bandeiras'],
  ['rosario','Largo do Rosário','Centro Histórico','Olhe a escala do largo e as ruas que saem dali, na região da Casa de Cora e dos becos.',46,'rosario'],

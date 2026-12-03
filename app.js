@@ -10,7 +10,7 @@ function creditosPage(){
 }
 let experienceRouteSignal, experienceRouteController;
 function showPage(){
- const routes={inicio:explorarPage,mapa:mapaPage,jogos:window.jogosPage,aprender:aprenderPage,vestibular:vestibularPage,patrimonio:patrimonioPage,pesquisas:pesquisasPage,ods:odsPage,visitar:visitarPage,leitura:leituraPage,terra:terraPage,campanha:campanhaPage,entregas:entregasPage,creditos:creditosPage};
+ const routes={inicio:explorarPage,mapa:mapaPage,jogos:window.jogosPage,aprender:aprenderPage,vestibular:vestibularPage,patrimonio:patrimonioPage,pesquisas:pesquisasPage,ods:odsPage,visitar:visitarPage,leitura:leituraPage,terra:terraPage,campanha:campanhaPage,entregas:entregasPage,creditos:creditosPage,imagens:acervoVisualPage};
  let [route,target]=location.hash.slice(1).split('/');if(!Object.prototype.hasOwnProperty.call(routes,route))route='inicio';
  document.querySelectorAll('#nav a').forEach(a=>{if(a.hash==='#'+(route==='terra'?'inicio':route==='leitura'?'visitar':['vestibular','patrimonio','pesquisas'].includes(route)?'aprender':route))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
  experienceRouteController?.abort();experienceRouteController=new AbortController();experienceRouteSignal=experienceRouteController.signal;
